@@ -1,2 +1,0 @@
-# Zhaoxi.Study
-project
